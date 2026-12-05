@@ -33,27 +33,27 @@ Total: **655,377** lines of code across **1510** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v6.0.6` (2026-11-09)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 13,356 · **Forks**: 3,300 · **Open issues**: 3,455 · **Contributors**: 717
+- **Stars**: 13,357 · **Forks**: 3,303 · **Open issues**: 3,455 · **Contributors**: 717
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 2912 · **Open PRs**: 152 · **Closed issues**: 2945 · **Open issues**: 510 · **Commits**: 13118
+- **Releases**: 40 · **Merged PRs**: 2913 · **Open PRs**: 155 · **Closed issues**: 2946 · **Open issues**: 509 · **Commits**: 13119
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 12 | 69 | 2 | 10 | 58 |
-| last60d | 2026-10-05 | 1 | 38 | 117 | 10 | 57 | 139 |
-| 90d | 2026-09-05 | 1 | 66 | 141 | 12 | 62 | 192 |
-| last180d | 2026-06-07 | 1 | 155 | 149 | 37 | 74 | 343 |
-| 360d | 2025-12-09 | 4 | 252 | 151 | 92 | 157 | 481 |
-| last720d | 2024-12-14 | 7 | 443 | 152 | 222 | 278 | 526 |
+| 30d | 2026-11-05 | 1 | 12 | 73 | 2 | 10 | 60 |
+| last60d | 2026-10-06 | 1 | 38 | 122 | 10 | 53 | 141 |
+| 90d | 2026-09-06 | 1 | 64 | 143 | 12 | 61 | 194 |
+| last180d | 2026-06-08 | 1 | 155 | 152 | 37 | 74 | 345 |
+| 360d | 2025-12-10 | 4 | 251 | 154 | 93 | 156 | 483 |
+| last720d | 2024-12-15 | 7 | 444 | 155 | 222 | 277 | 527 |
 
 ## Release assets
 
@@ -65,6 +65,25 @@ Total: **655,377** lines of code across **1510** files in the top 5 languages.
 | [windows-x64-v6.0.6.zip](https://github.com/assimp/assimp/releases/download/v6.0.6/windows-x64-v6.0.6.zip) | 17.8 MiB | `native/win/x64` |
 | [windows-x86-v6.0.6.zip](https://github.com/assimp/assimp/releases/download/v6.0.6/windows-x86-v6.0.6.zip) | 17.3 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **196** distros on [repology.org](https://repology.org/project/assimp). **36** are ✅ on the latest upstream release, **127** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `6.0.5` | 🪦 legacy |
+| Debian 14 | `6.0.5` | ⚠️ outdated |
+| Debian 13 | `5.4.3` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `6.0.4` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `5.3.1` | ⚠️ outdated |
+| Arch | `6.0.6` | ✅ latest |
+| Homebrew | `6.0.6` | ✅ latest |
+| Fedora rawhide | `6.0.6` | ✅ latest |
+| Nix unstable | `6.0.5` | ⚠️ outdated |
+| Void | `5.2.5` | ⚠️ outdated |
+| Alpine edge | `6.0.4` | ⚠️ outdated |
+| openSUSE Tumbleweed | `6.0.5` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for assimp lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `assimp` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -74,4 +93,4 @@ Install metadata for assimp lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:33:12Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T01:29:26Z._
