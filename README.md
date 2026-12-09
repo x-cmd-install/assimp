@@ -14,13 +14,13 @@ x install assimp
 
 ## Code insight
 
-Total: **655,425** lines of code across **1510** files in the top 5 languages.
+Total: **655,690** lines of code across **1510** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 215,819 | 53,446 | 39,407 | 745 |
+| Cpp | 216,046 | 53,451 | 39,419 | 745 |
 | Alex | 143,084 | 0 | 2,345 | 14 |
-| CHeader | 117,175 | 61,700 | 25,512 | 728 |
+| CHeader | 117,213 | 61,716 | 25,517 | 728 |
 | Cobol | 65,764 | 1 | 4 | 8 |
 | Xml | 41,658 | 13 | 60 | 15 |
 
@@ -33,27 +33,27 @@ Total: **655,425** lines of code across **1510** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v6.0.6` (2026-11-09)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-08
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 13,361 · **Forks**: 3,306 · **Open issues**: 3,469 · **Contributors**: 718
+- **Stars**: 13,373 · **Forks**: 3,313 · **Open issues**: 3,470 · **Contributors**: 720
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 2916 · **Open PRs**: 156 · **Closed issues**: 2951 · **Open issues**: 518 · **Commits**: 13122
+- **Releases**: 40 · **Merged PRs**: 2918 · **Open PRs**: 158 · **Closed issues**: 2952 · **Open issues**: 518 · **Commits**: 13124
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 13 | 74 | 4 | 22 | 46 |
-| last60d | 2026-10-07 | 1 | 38 | 124 | 13 | 64 | 131 |
-| 90d | 2026-09-07 | 1 | 67 | 144 | 15 | 72 | 193 |
-| last180d | 2026-06-09 | 1 | 152 | 153 | 39 | 85 | 339 |
-| 360d | 2025-12-11 | 4 | 254 | 155 | 98 | 165 | 478 |
-| last720d | 2024-12-16 | 7 | 447 | 156 | 227 | 286 | 530 |
+| 30d | 2026-11-09 | 1 | 13 | 76 | 4 | 22 | 50 |
+| last60d | 2026-10-10 | 1 | 34 | 124 | 14 | 64 | 135 |
+| 90d | 2026-09-10 | 1 | 67 | 145 | 16 | 72 | 197 |
+| last180d | 2026-06-12 | 1 | 150 | 155 | 40 | 84 | 343 |
+| 360d | 2025-12-14 | 4 | 255 | 157 | 98 | 165 | 482 |
+| last720d | 2024-12-19 | 7 | 445 | 158 | 226 | 286 | 528 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for assimp lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:24:47Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:35:19Z._
