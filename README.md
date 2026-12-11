@@ -14,11 +14,11 @@ x install assimp
 
 ## Code insight
 
-Total: **655,693** lines of code across **1510** files in the top 5 languages.
+Total: **655,694** lines of code across **1510** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 216,049 | 53,454 | 39,419 | 745 |
+| Cpp | 216,050 | 53,454 | 39,419 | 745 |
 | Alex | 143,084 | 0 | 2,345 | 14 |
 | CHeader | 117,213 | 61,716 | 25,517 | 728 |
 | Cobol | 65,764 | 1 | 4 | 8 |
@@ -33,27 +33,27 @@ Total: **655,693** lines of code across **1510** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v6.0.6` (2026-11-09)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 13,375 · **Forks**: 3,314 · **Open issues**: 3,470 · **Contributors**: 720
+- **Stars**: 13,378 · **Forks**: 3,314 · **Open issues**: 3,470 · **Contributors**: 720
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 2919 · **Open PRs**: 154 · **Closed issues**: 2952 · **Open issues**: 518 · **Commits**: 13125
+- **Releases**: 40 · **Merged PRs**: 2920 · **Open PRs**: 154 · **Closed issues**: 2953 · **Open issues**: 517 · **Commits**: 13126
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 13 | 77 | 4 | 21 | 52 |
-| last60d | 2026-10-11 | 1 | 34 | 121 | 14 | 64 | 137 |
-| 90d | 2026-09-11 | 1 | 68 | 141 | 16 | 72 | 199 |
-| last180d | 2026-06-13 | 1 | 149 | 151 | 40 | 84 | 345 |
-| 360d | 2025-12-15 | 4 | 253 | 153 | 98 | 165 | 484 |
-| last720d | 2024-12-20 | 7 | 446 | 154 | 226 | 284 | 529 |
+| 30d | 2026-11-11 | 0 | 11 | 78 | 4 | 20 | 54 |
+| last60d | 2026-10-12 | 1 | 33 | 121 | 14 | 64 | 139 |
+| 90d | 2026-09-12 | 1 | 69 | 141 | 16 | 71 | 201 |
+| last180d | 2026-06-14 | 1 | 147 | 151 | 41 | 83 | 347 |
+| 360d | 2025-12-16 | 4 | 254 | 153 | 99 | 164 | 486 |
+| last720d | 2024-12-21 | 7 | 447 | 154 | 227 | 283 | 530 |
 
 ## Release assets
 
@@ -65,25 +65,6 @@ Total: **655,693** lines of code across **1510** files in the top 5 languages.
 | [windows-x64-v6.0.6.zip](https://github.com/assimp/assimp/releases/download/v6.0.6/windows-x64-v6.0.6.zip) | 17.8 MiB | `native/win/x64` |
 | [windows-x86-v6.0.6.zip](https://github.com/assimp/assimp/releases/download/v6.0.6/windows-x86-v6.0.6.zip) | 17.3 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **199** distros on [repology.org](https://repology.org/project/assimp). **39** are ✅ on the latest upstream release, **127** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `6.0.5` | 🪦 legacy |
-| Debian 14 | `6.0.5` | ⚠️ outdated |
-| Debian 13 | `5.4.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `6.0.4` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.3.1` | ⚠️ outdated |
-| Arch | `6.0.6` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `6.0.6` | ✅ latest |
-| Nix unstable | `6.0.5` | ⚠️ outdated |
-| Void | `6.0.6` | ✅ latest |
-| Alpine edge | `6.0.4` | ⚠️ outdated |
-| openSUSE Tumbleweed | `6.0.5` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for assimp lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `assimp` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +74,4 @@ Install metadata for assimp lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:40:10Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:03:46Z._
