@@ -1,10 +1,21 @@
-- repo: homebrew
+- repo: raspbian_testing
+  subrepo: main
   srcname: assimp
+  binnames:
+    - libassimp6
+    - libassimp-dev
+    - libassimp-doc
+    - assimp-utils
+    - python3-pyassimp
+    - assimp-testmodels
   visiblename: assimp
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Portable library for importing many well-known 3D model formats
+  version: 6.0.5
+  origversion: 6.0.5+ds-1
+  status: outdated
+  maintainers:
+    - umlaeute@debian.org
+  categories:
+    - graphics
 - repo: aerynos
   srcname: assimp
   visiblename: assimp
@@ -14,91 +25,96 @@
   summary: Open Asset Import Library
   licenses:
     - BSD-3-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: assimp
+- repo: pkgsrc_current
+  srcname: multimedia/assimp
   binname: assimp
-  visiblename: assimp
-  version: 6.0.4
-  origversion: 6.0.4-r0
-  status: outdated
-  summary: Open Asset Import Library imports and exports 3D model formats
-  maintainers:
-    - russ@rw.id.au
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: assimp
-  binname: assimp-dev
-  visiblename: assimp-dev
-  version: 6.0.4
-  origversion: 6.0.4-r0
-  status: outdated
-  summary: Open Asset Import Library imports and exports 3D model formats (development files)
-  maintainers:
-    - russ@rw.id.au
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: assimp
-  binname: assimp-libs
-  visiblename: assimp-libs
-  version: 6.0.4
-  origversion: 6.0.4-r0
-  status: outdated
-  summary: Open Asset Import Library imports and exports 3D model formats (libraries)
-  maintainers:
-    - russ@rw.id.au
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: assimp
-  binname: assimp
-  visiblename: assimp
-  version: 6.0.4
-  origversion: 6.0.4-r0
-  status: outdated
-  summary: Open Asset Import Library imports and exports 3D model formats
-  maintainers:
-    - russ@rw.id.au
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: assimp
-  binname: assimp-dev
-  visiblename: assimp-dev
-  version: 6.0.4
-  origversion: 6.0.4-r0
-  status: outdated
-  summary: Open Asset Import Library imports and exports 3D model formats (development files)
-  maintainers:
-    - russ@rw.id.au
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: assimp
-  binname: assimp-libs
-  visiblename: assimp-libs
-  version: 6.0.4
-  origversion: 6.0.4-r0
-  status: outdated
-  summary: Open Asset Import Library imports and exports 3D model formats (libraries)
-  maintainers:
-    - russ@rw.id.au
-  licenses:
-    - BSD-3-Clause
-- repo: homebrew
-  srcname: assimp
-  visiblename: assimp
+  visiblename: multimedia/assimp
   version: 6.0.6
   origversion: null
   status: newest
-  summary: Portable library for importing many well-known 3D model formats
+  summary: Library to import various 3D model formats
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - multimedia
+- repo: alpine_3_23
+  subrepo: community
+  srcname: assimp
+  binname: assimp
+  visiblename: assimp
+  version: 6.0.4
+  origversion: 6.0.4-r0
+  status: outdated
+  summary: Open Asset Import Library imports and exports 3D model formats
+  maintainers:
+    - russ@rw.id.au
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: assimp
+  binname: assimp-dev
+  visiblename: assimp-dev
+  version: 6.0.4
+  origversion: 6.0.4-r0
+  status: outdated
+  summary: Open Asset Import Library imports and exports 3D model formats (development files)
+  maintainers:
+    - russ@rw.id.au
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: assimp
+  binname: assimp-libs
+  visiblename: assimp-libs
+  version: 6.0.4
+  origversion: 6.0.4-r0
+  status: outdated
+  summary: Open Asset Import Library imports and exports 3D model formats (libraries)
+  maintainers:
+    - russ@rw.id.au
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: assimp
+  binname: assimp
+  visiblename: assimp
+  version: 6.0.4
+  origversion: 6.0.4-r0
+  status: outdated
+  summary: Open Asset Import Library imports and exports 3D model formats
+  maintainers:
+    - russ@rw.id.au
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: assimp
+  binname: assimp-dev
+  visiblename: assimp-dev
+  version: 6.0.4
+  origversion: 6.0.4-r0
+  status: outdated
+  summary: Open Asset Import Library imports and exports 3D model formats (development files)
+  maintainers:
+    - russ@rw.id.au
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: assimp
+  binname: assimp-libs
+  visiblename: assimp-libs
+  version: 6.0.4
+  origversion: 6.0.4-r0
+  status: outdated
+  summary: Open Asset Import Library imports and exports 3D model formats (libraries)
+  maintainers:
+    - russ@rw.id.au
+  licenses:
+    - BSD-3-Clause
 - repo: alpine_3_25
   subrepo: community
   srcname: assimp
@@ -318,26 +334,8 @@
     - python3-pyassimp
     - assimp-testmodels
   visiblename: assimp
-  version: 6.0.5
-  origversion: 6.0.5+ds-1
-  status: legacy
-  maintainers:
-    - umlaeute@debian.org
-  categories:
-    - graphics
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: assimp
-  binnames:
-    - libassimp6
-    - libassimp-dev
-    - libassimp-doc
-    - assimp-utils
-    - python3-pyassimp
-    - assimp-testmodels
-  visiblename: assimp
   version: 6.0.6
-  origversion: 6.0.6+ds-1
+  origversion: 6.0.6+ds-1.1
   status: newest
   maintainers:
     - umlaeute@debian.org
@@ -355,12 +353,23 @@
     - assimp-testmodels
   visiblename: assimp
   version: 6.0.6
-  origversion: 6.0.6+ds-1
+  origversion: 6.0.6+ds-1.1
   status: newest
   maintainers:
     - umlaeute@debian.org
   categories:
     - graphics
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: assimp
+  binname: assimp
+  visiblename: assimp
+  version: 6.0.6
+  origversion: 6.0.6-1
+  status: newest
+  summary: Library to import various well-known 3D model formats in an uniform manner
+  licenses:
+    - BSD-3-Clause
 - repo: exherbo
   subrepo: x11
   srcname: media-libs/assimp
@@ -391,23 +400,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: updates
-  srcname: assimp
-  binnames:
-    - assimp
-    - assimp-devel
-    - python3-assimp
-    - assimp-doc
-  visiblename: assimp
-  version: 6.0.6
-  origversion: 6.0.6-1.fc44
-  status: newest
-  summary: Library to import various 3D model formats into applications
-  licenses:
-    - BSD-3-Clause AND MIT AND BSL-1.0 AND Unlicense AND Zlib
-  categories:
-    - Unspecified
-- repo: fedora_44
   subrepo: release
   srcname: assimp
   binnames:
@@ -424,8 +416,8 @@
     - BSD-3-Clause AND MIT AND BSL-1.0 AND Unlicense AND Zlib
   categories:
     - Unspecified
-- repo: fedora_45
-  subrepo: release
+- repo: fedora_44
+  subrepo: updates
   srcname: assimp
   binnames:
     - assimp
@@ -433,9 +425,9 @@
     - python3-assimp
     - assimp-doc
   visiblename: assimp
-  version: 6.0.5
-  origversion: 6.0.5-5.fc45
-  status: legacy
+  version: 6.0.6
+  origversion: 6.0.6-1.fc44
+  status: newest
   summary: Library to import various 3D model formats into applications
   licenses:
     - BSD-3-Clause AND MIT AND BSL-1.0 AND Unlicense AND Zlib
@@ -453,6 +445,23 @@
   version: 6.0.6
   origversion: 6.0.6-1.fc45
   status: newest
+  summary: Library to import various 3D model formats into applications
+  licenses:
+    - BSD-3-Clause AND MIT AND BSL-1.0 AND Unlicense AND Zlib
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: release
+  srcname: assimp
+  binnames:
+    - assimp
+    - assimp-devel
+    - python3-assimp
+    - assimp-doc
+  visiblename: assimp
+  version: 6.0.5
+  origversion: 6.0.5-5.fc45
+  status: legacy
   summary: Library to import various 3D model formats into applications
   licenses:
     - BSD-3-Clause AND MIT AND BSL-1.0 AND Unlicense AND Zlib
@@ -487,22 +496,6 @@
     - yuri@freebsd.org
   categories:
     - multimedia
-- repo: mageia_10
-  subrepo: core/release
-  srcname: assimp
-  binnames:
-    - assimp
-    - libassimp6
-    - libassimp-devel
-  visiblename: assimp
-  version: 6.0.4
-  origversion: 6.0.4-2.mga10
-  status: outdated
-  summary: Library to import various 3D model formats into applications
-  licenses:
-    - BSD and MIT and Boost and unlicense and zlib
-  categories:
-    - Graphics/3D
 - repo: haikuports_master
   srcname: media-libs/assimp
   visiblename: media-libs/assimp
@@ -511,6 +504,42 @@
   status: outdated
   categories:
     - media-libs
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: assimp
+  binname: assimp
+  visiblename: assimp
+  version: 6.0.6
+  origversion: 6.0.6-1
+  status: newest
+  summary: Library to import various well-known 3D model formats in an uniform manner
+  licenses:
+    - BSD-3-Clause
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: assimp
+  binname: assimp
+  visiblename: assimp
+  version: 6.0.6
+  origversion: 6.0.6-1
+  status: newest
+  summary: Library to import various well-known 3D model formats in an uniform manner
+  licenses:
+    - BSD-3-Clause
+- repo: homebrew
+  srcname: assimp
+  visiblename: assimp
+  version: 6.0.6
+  origversion: null
+  status: newest
+  summary: Portable library for importing many well-known 3D model formats
+- repo: homebrew
+  srcname: assimp
+  visiblename: assimp
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Portable library for importing many well-known 3D model formats
 - repo: kali_rolling
   subrepo: main
   srcname: assimp
@@ -543,6 +572,22 @@
     - BSD
   categories:
     - graphics
+- repo: mageia_10
+  subrepo: core/release
+  srcname: assimp
+  binnames:
+    - assimp
+    - libassimp6
+    - libassimp-devel
+  visiblename: assimp
+  version: 6.0.4
+  origversion: 6.0.4-2.mga10
+  status: outdated
+  summary: Library to import various 3D model formats into applications
+  licenses:
+    - BSD and MIT and Boost and unlicense and zlib
+  categories:
+    - Graphics/3D
 - repo: mageia_cauldron
   subrepo: core/release
   srcname: assimp
@@ -559,39 +604,6 @@
     - BSD and MIT and Boost and unlicense and zlib
   categories:
     - Graphics/3D
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: assimp
-  binname: assimp
-  visiblename: assimp
-  version: 6.0.6
-  origversion: 6.0.6-1
-  status: newest
-  summary: Library to import various well-known 3D model formats in an uniform manner
-  licenses:
-    - BSD-3-Clause
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: assimp
-  binname: assimp
-  visiblename: assimp
-  version: 6.0.6
-  origversion: 6.0.6-1
-  status: newest
-  summary: Library to import various well-known 3D model formats in an uniform manner
-  licenses:
-    - BSD-3-Clause
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: assimp
-  binname: assimp
-  visiblename: assimp
-  version: 6.0.6
-  origversion: 6.0.6-1
-  status: newest
-  summary: Library to import various well-known 3D model formats in an uniform manner
-  licenses:
-    - BSD-3-Clause
 - repo: msys2_clang64
   srcname: mingw-w64-assimp
   binname: mingw-w64-clang-x86_64-assimp
@@ -644,15 +656,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - BSD-3-Clause
-- repo: pclinuxos
-  srcname: assimp
-  visiblename: assimp
-  version: 6.0.5
-  origversion: 6.0.5-1pclos2026
-  status: outdated
-  summary: Library to import various 3D model formats into applications
-  categories:
-    - Graphics/3D
 - repo: nix_stable_26_11
   srcname: assimp
   visiblename: assimp
@@ -701,22 +704,6 @@
     - assimp-devel
   visiblename: assimp
   version: 6.0.5
-  origversion: 6.0.5-102.33
-  status: outdated
-  summary: Library to load and process 3D scenes from various data formats
-  licenses:
-    - BSD-3-Clause AND MIT
-  categories:
-    - Unspecified
-- repo: opensuse_games_tumbleweed
-  srcname: assimp
-  binnames:
-    - assimp-debuginfo
-    - assimp-debugsource
-    - libassimp6
-    - assimp-devel
-  visiblename: assimp
-  version: 6.0.5
   origversion: 6.0.5-102.34
   status: outdated
   summary: Library to load and process 3D scenes from various data formats
@@ -724,6 +711,15 @@
     - BSD-3-Clause AND MIT
   categories:
     - Unspecified
+- repo: pclinuxos
+  srcname: assimp
+  visiblename: assimp
+  version: 6.0.5
+  origversion: 6.0.5-1pclos2026
+  status: outdated
+  summary: Library to import various 3D model formats into applications
+  categories:
+    - Graphics/3D
 - repo: pkgsrc_2026_2
   srcname: multimedia/assimp
   binname: assimp
@@ -748,36 +744,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - multimedia
-- repo: pkgsrc_current
-  srcname: multimedia/assimp
-  binname: assimp
-  visiblename: multimedia/assimp
-  version: 6.0.6
-  origversion: null
-  status: newest
-  summary: Library to import various 3D model formats
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - multimedia
-- repo: raspbian_testing
-  subrepo: main
-  srcname: assimp
-  binnames:
-    - libassimp6
-    - libassimp-dev
-    - libassimp-doc
-    - assimp-utils
-    - python3-pyassimp
-    - assimp-testmodels
-  visiblename: assimp
-  version: 6.0.5
-  origversion: 6.0.5+ds-1
-  status: outdated
-  maintainers:
-    - umlaeute@debian.org
-  categories:
-    - graphics
 - repo: solus
   srcname: assimp
   binname: assimp
@@ -1046,6 +1012,79 @@
   summary: Portable Open-Source library to import various well-known 3D model formats in a uniform manner
   licenses:
     - BSD-3-Clause
+- repo: pld
+  srcname: assimp
+  visiblename: assimp
+  version: 5.2.5
+  origversion: 5.2.5-1
+  status: outdated
+  vulnerable: true
+- repo: ptxdist
+  srcname: assimp
+  visiblename: assimp
+  version: 5.4.3
+  origversion: null
+  status: outdated
+  licenses:
+    - Open Asset Import Library (assimp)
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: assimp
+  binnames:
+    - assimp-testmodels
+    - assimp-utils
+    - libassimp-dev
+    - libassimp-doc
+    - libassimp5
+    - python3-pyassimp
+  visiblename: assimp
+  version: 5.0.1
+  origversion: 5.0.1~ds0-2
+  status: outdated
+  maintainers:
+    - umlaeute@debian.org
+  categories:
+    - graphics
+  vulnerable: true
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: assimp
+  binnames:
+    - libassimp5
+    - libassimp-dev
+    - libassimp-doc
+    - assimp-utils
+    - python3-pyassimp
+    - assimp-testmodels
+  visiblename: assimp
+  version: 5.2.5
+  origversion: 5.2.5~ds0-1
+  status: outdated
+  maintainers:
+    - umlaeute@debian.org
+  categories:
+    - graphics
+  vulnerable: true
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: assimp
+  binnames:
+    - assimp-testmodels
+    - assimp-utils
+    - libassimp-dev
+    - libassimp-doc
+    - libassimp5
+    - python3-pyassimp
+  visiblename: assimp
+  version: 5.4.3
+  origversion: 5.4.3+ds-2
+  status: outdated
+  maintainers:
+    - umlaeute@debian.org
+  categories:
+    - graphics
+  vulnerable: true
 - repo: adelie_current
   subrepo: user
   srcname: assimp
@@ -1059,6 +1098,25 @@
     - me@zv.io
   licenses:
     - BSD-3-Clause
+  vulnerable: true
+- repo: raspbian_stable
+  subrepo: main
+  srcname: assimp
+  binnames:
+    - libassimp5
+    - libassimp-dev
+    - libassimp-doc
+    - assimp-utils
+    - python3-pyassimp
+    - assimp-testmodels
+  visiblename: assimp
+  version: 5.4.3
+  origversion: 5.4.3+ds-2
+  status: outdated
+  maintainers:
+    - umlaeute@debian.org
+  categories:
+    - graphics
   vulnerable: true
 - repo: adelie_current
   subrepo: user
@@ -1298,6 +1356,17 @@
   licenses:
     - BSD-3-Clause
   vulnerable: true
+- repo: crux_37
+  subrepo: contrib
+  srcname: assimp
+  visiblename: assimp
+  version: 5.4.3
+  origversion: null
+  status: outdated
+  summary: Library to import various well-known 3D model formats in an uniform manner
+  maintainers:
+    - tbier@posteo.de
+  vulnerable: true
 - repo: chimera
   subrepo: main
   srcname: assimp
@@ -1450,17 +1519,6 @@
   version: 5.4.3
   origversion: null
   status: legacy
-  vulnerable: true
-- repo: crux_37
-  subrepo: contrib
-  srcname: assimp
-  visiblename: assimp
-  version: 5.4.3
-  origversion: null
-  status: outdated
-  summary: Library to import various well-known 3D model formats in an uniform manner
-  maintainers:
-    - tbier@posteo.de
   vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
@@ -1821,6 +1879,16 @@
   categories:
     - media-libs
   vulnerable: true
+- repo: xrepo
+  srcname: assimp
+  visiblename: assimp
+  version: 5.4.0
+  origversion: null
+  status: legacy
+  summary: Portable Open-Source library to import various well-known 3D model formats in a uniform manner
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
 - repo: liguros_stable
   srcname: media-libs/assimp
   visiblename: media-libs/assimp
@@ -1865,35 +1933,6 @@
     - BSD
   categories:
     - media-libs
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
-  srcname: assimp
-  binnames:
-    - libassimp5
-    - libassimp-dev
-    - libassimp-doc
-    - assimp-utils
-    - python3-pyassimp
-    - assimp-testmodels
-  visiblename: assimp
-  version: 5.4.3
-  origversion: 5.4.3+ds-2
-  status: outdated
-  maintainers:
-    - umlaeute@debian.org
-  categories:
-    - graphics
-  vulnerable: true
-- repo: pclinuxos
-  srcname: assimp
-  visiblename: assimp
-  version: 3.3.1
-  origversion: 3.3.1-2pclos2019
-  status: legacy
-  summary: Library to import various 3D model formats into applications
-  categories:
-    - Graphics
   vulnerable: true
 - repo: mx_21
   subrepo: main
@@ -2149,24 +2188,6 @@
   categories:
     - Graphics
   vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial/universe
-  srcname: assimp
-  binnames:
-    - libassimp3v5
-    - libassimp-dev
-    - libassimp-doc
-    - assimp-utils
-    - python-pyassimp
-  visiblename: assimp
-  version: "3.2"
-  origversion: 3.2~dfsg-3
-  status: outdated
-  maintainers:
-    - umlaeute@debian.org
-  categories:
-    - universe/graphics
-  vulnerable: true
 - repo: openmandriva_rolling
   subrepo: main/release
   srcname: assimp
@@ -2283,6 +2304,16 @@
   categories:
     - Development/Libraries/C and C++
   vulnerable: true
+- repo: xrepo
+  srcname: assimp
+  visiblename: assimp
+  version: 5.2.3
+  origversion: null
+  status: legacy
+  summary: Portable Open-Source library to import various well-known 3D model formats in a uniform manner
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
 - repo: opensuse_leap_15_6
   subrepo: updates/backports
   srcname: assimp
@@ -2316,6 +2347,25 @@
     - graphics
   vulnerable: true
 - repo: parrot
+  subrepo: parrot/main
+  srcname: assimp
+  binnames:
+    - libassimp5
+    - libassimp-dev
+    - libassimp-doc
+    - assimp-utils
+    - python3-pyassimp
+    - assimp-testmodels
+  visiblename: assimp
+  version: 5.4.3
+  origversion: 5.4.3+ds-2
+  status: outdated
+  maintainers:
+    - umlaeute@debian.org
+  categories:
+    - graphics
+  vulnerable: true
+- repo: parrot
   subrepo: parrot-updates/main
   srcname: assimp
   binnames:
@@ -2334,6 +2384,16 @@
   categories:
     - graphics
   vulnerable: true
+- repo: pclinuxos
+  srcname: assimp
+  visiblename: assimp
+  version: 3.3.1
+  origversion: 3.3.1-2pclos2019
+  status: legacy
+  summary: Library to import various 3D model formats into applications
+  categories:
+    - Graphics
+  vulnerable: true
 - repo: pisi_main
   subrepo: main
   srcname: multimedia/graphics/assimp
@@ -2346,98 +2406,6 @@
     - groni@pisilinux.org
   licenses:
     - BSD
-  vulnerable: true
-- repo: pld
-  srcname: assimp
-  visiblename: assimp
-  version: 5.2.5
-  origversion: 5.2.5-1
-  status: outdated
-  vulnerable: true
-- repo: ptxdist
-  srcname: assimp
-  visiblename: assimp
-  version: 5.4.3
-  origversion: null
-  status: outdated
-  licenses:
-    - Open Asset Import Library (assimp)
-  vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: assimp
-  binnames:
-    - assimp-testmodels
-    - assimp-utils
-    - libassimp-dev
-    - libassimp-doc
-    - libassimp5
-    - python3-pyassimp
-  visiblename: assimp
-  version: 5.0.1
-  origversion: 5.0.1~ds0-2
-  status: outdated
-  maintainers:
-    - umlaeute@debian.org
-  categories:
-    - graphics
-  vulnerable: true
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: assimp
-  binnames:
-    - assimp-testmodels
-    - assimp-utils
-    - libassimp-dev
-    - libassimp-doc
-    - libassimp5
-    - python3-pyassimp
-  visiblename: assimp
-  version: 5.4.3
-  origversion: 5.4.3+ds-2
-  status: outdated
-  maintainers:
-    - umlaeute@debian.org
-  categories:
-    - graphics
-  vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: assimp
-  binnames:
-    - libassimp5
-    - libassimp-dev
-    - libassimp-doc
-    - assimp-utils
-    - python3-pyassimp
-    - assimp-testmodels
-  visiblename: assimp
-  version: 5.2.5
-  origversion: 5.2.5~ds0-1
-  status: outdated
-  maintainers:
-    - umlaeute@debian.org
-  categories:
-    - graphics
-  vulnerable: true
-- repo: raspbian_stable
-  subrepo: main
-  srcname: assimp
-  binnames:
-    - libassimp5
-    - libassimp-dev
-    - libassimp-doc
-    - assimp-utils
-    - python3-pyassimp
-    - assimp-testmodels
-  visiblename: assimp
-  version: 5.4.3
-  origversion: 5.4.3+ds-2
-  status: outdated
-  maintainers:
-    - umlaeute@debian.org
-  categories:
-    - graphics
   vulnerable: true
 - repo: rosa_2019_1
   subrepo: main/release
@@ -2508,6 +2476,24 @@
   status: outdated
   maintainers:
     - zmoelnig@iem.at
+  categories:
+    - universe/graphics
+  vulnerable: true
+- repo: ubuntu_16_04
+  subrepo: xenial/universe
+  srcname: assimp
+  binnames:
+    - libassimp3v5
+    - libassimp-dev
+    - libassimp-doc
+    - assimp-utils
+    - python-pyassimp
+  visiblename: assimp
+  version: "3.2"
+  origversion: 3.2~dfsg-3
+  status: outdated
+  maintainers:
+    - umlaeute@debian.org
   categories:
     - universe/graphics
   vulnerable: true
@@ -2668,16 +2654,6 @@
 - repo: xrepo
   srcname: assimp
   visiblename: assimp
-  version: 5.2.3
-  origversion: null
-  status: legacy
-  summary: Portable Open-Source library to import various well-known 3D model formats in a uniform manner
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: xrepo
-  srcname: assimp
-  visiblename: assimp
   version: 5.2.4
   origversion: null
   status: legacy
@@ -2709,16 +2685,6 @@
   srcname: assimp
   visiblename: assimp
   version: 5.3.1
-  origversion: null
-  status: legacy
-  summary: Portable Open-Source library to import various well-known 3D model formats in a uniform manner
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: xrepo
-  srcname: assimp
-  visiblename: assimp
-  version: 5.4.0
   origversion: null
   status: legacy
   summary: Portable Open-Source library to import various well-known 3D model formats in a uniform manner
