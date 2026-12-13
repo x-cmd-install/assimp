@@ -24,6 +24,16 @@ x install assimp
 | Cobol | 65,764 | 1 | 4 | 8 |
 | Xml | 41,658 | 13 | 60 | 15 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **6.9 / 10**
+
+评分最低的几项:
+
+- **Token-Permissions** (-1/10) — No tokens found
+- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Packaging** (-1/10) — packaging workflow not detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/assimp/assimp>
@@ -38,22 +48,22 @@ x install assimp
 
 ## 流行度
 
-- **Star**: 13,378 · **Fork**: 3,315 · **开放 issue**: 3,471 · **贡献者**: 720
+- **Star**: 13,382 · **Fork**: 3,317 · **开放 issue**: 3,471 · **贡献者**: 720
 
 ## 累计统计
 
-- **发布数**: 40 · **已合并 PR**: 2920 · **开放 PR**: 157 · **已关闭 issue**: 2953 · **开放 issue**: 518 · **提交数**: 13126
+- **发布数**: 40 · **已合并 PR**: 2920 · **开放 PR**: 165 · **已关闭 issue**: 2953 · **开放 issue**: 518 · **提交数**: 13126
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 11 | 80 | 4 | 21 | 54 |
-| last60d | 2026-10-13 | 1 | 33 | 115 | 13 | 59 | 139 |
-| 90d | 2026-09-13 | 1 | 69 | 144 | 16 | 72 | 201 |
-| last180d | 2026-06-15 | 1 | 147 | 154 | 41 | 84 | 347 |
-| 360d | 2025-12-17 | 4 | 254 | 156 | 99 | 165 | 486 |
-| last720d | 2024-12-22 | 7 | 447 | 157 | 226 | 284 | 530 |
+| 30d | 2026-11-13 | 0 | 10 | 88 | 4 | 21 | 49 |
+| last60d | 2026-10-14 | 1 | 33 | 122 | 13 | 52 | 134 |
+| 90d | 2026-09-14 | 1 | 69 | 152 | 15 | 72 | 183 |
+| last180d | 2026-06-16 | 1 | 145 | 162 | 41 | 84 | 339 |
+| 360d | 2025-12-18 | 4 | 252 | 164 | 99 | 165 | 480 |
+| last720d | 2024-12-23 | 7 | 444 | 165 | 226 | 284 | 530 |
 
 ## Release 资产
 
@@ -65,25 +75,6 @@ x install assimp
 | [windows-x64-v6.0.6.zip](https://github.com/assimp/assimp/releases/download/v6.0.6/windows-x64-v6.0.6.zip) | 17.8 MiB | `native/win/x64` |
 | [windows-x86-v6.0.6.zip](https://github.com/assimp/assimp/releases/download/v6.0.6/windows-x86-v6.0.6.zip) | 17.3 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/assimp) 上共有 **197** 个发行版报告此项目。**39** 个 ✅ 已是最新上游版本，**126** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `6.0.6` | ✅ latest |
-| Debian 14 | `6.0.5` | ⚠️ outdated |
-| Debian 13 | `5.4.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `6.0.4` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.3.1` | ⚠️ outdated |
-| Arch | `6.0.6` | ✅ latest |
-| Homebrew | `6.0.6` | ✅ latest |
-| Fedora rawhide | `6.0.6` | ✅ latest |
-| Nix unstable | `6.0.5` | ⚠️ outdated |
-| Void | `6.0.6` | ✅ latest |
-| Alpine edge | `6.0.4` | ⚠️ outdated |
-| openSUSE Tumbleweed | `6.0.5` | ⚠️ outdated |
-
 ## 改进这些数据
 
 assimp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `assimp` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -93,4 +84,4 @@ assimp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T14:45:35Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T13:21:20Z._

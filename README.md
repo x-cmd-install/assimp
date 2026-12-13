@@ -24,6 +24,16 @@ Total: **655,694** lines of code across **1510** files in the top 5 languages.
 | Cobol | 65,764 | 1 | 4 | 8 |
 | Xml | 41,658 | 13 | 60 | 15 |
 
+## OpenSSF Scorecard
+
+Overall score: **6.9 / 10**
+
+Lowest-scoring checks:
+
+- **Token-Permissions** (-1/10) — No tokens found
+- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Packaging** (-1/10) — packaging workflow not detected
+
 ## Source
 
 - **Upstream**: <https://github.com/assimp/assimp>
@@ -38,22 +48,22 @@ Total: **655,694** lines of code across **1510** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 13,378 · **Forks**: 3,315 · **Open issues**: 3,471 · **Contributors**: 720
+- **Stars**: 13,382 · **Forks**: 3,317 · **Open issues**: 3,471 · **Contributors**: 720
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 2920 · **Open PRs**: 157 · **Closed issues**: 2953 · **Open issues**: 518 · **Commits**: 13126
+- **Releases**: 40 · **Merged PRs**: 2920 · **Open PRs**: 165 · **Closed issues**: 2953 · **Open issues**: 518 · **Commits**: 13126
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 11 | 80 | 4 | 21 | 54 |
-| last60d | 2026-10-13 | 1 | 33 | 115 | 13 | 59 | 139 |
-| 90d | 2026-09-13 | 1 | 69 | 144 | 16 | 72 | 201 |
-| last180d | 2026-06-15 | 1 | 147 | 154 | 41 | 84 | 347 |
-| 360d | 2025-12-17 | 4 | 254 | 156 | 99 | 165 | 486 |
-| last720d | 2024-12-22 | 7 | 447 | 157 | 226 | 284 | 530 |
+| 30d | 2026-11-13 | 0 | 10 | 88 | 4 | 21 | 49 |
+| last60d | 2026-10-14 | 1 | 33 | 122 | 13 | 52 | 134 |
+| 90d | 2026-09-14 | 1 | 69 | 152 | 15 | 72 | 183 |
+| last180d | 2026-06-16 | 1 | 145 | 162 | 41 | 84 | 339 |
+| 360d | 2025-12-18 | 4 | 252 | 164 | 99 | 165 | 480 |
+| last720d | 2024-12-23 | 7 | 444 | 165 | 226 | 284 | 530 |
 
 ## Release assets
 
@@ -65,25 +75,6 @@ Total: **655,694** lines of code across **1510** files in the top 5 languages.
 | [windows-x64-v6.0.6.zip](https://github.com/assimp/assimp/releases/download/v6.0.6/windows-x64-v6.0.6.zip) | 17.8 MiB | `native/win/x64` |
 | [windows-x86-v6.0.6.zip](https://github.com/assimp/assimp/releases/download/v6.0.6/windows-x86-v6.0.6.zip) | 17.3 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **197** distros on [repology.org](https://repology.org/project/assimp). **39** are ✅ on the latest upstream release, **126** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `6.0.6` | ✅ latest |
-| Debian 14 | `6.0.5` | ⚠️ outdated |
-| Debian 13 | `5.4.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `6.0.4` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.3.1` | ⚠️ outdated |
-| Arch | `6.0.6` | ✅ latest |
-| Homebrew | `6.0.6` | ✅ latest |
-| Fedora rawhide | `6.0.6` | ✅ latest |
-| Nix unstable | `6.0.5` | ⚠️ outdated |
-| Void | `6.0.6` | ✅ latest |
-| Alpine edge | `6.0.4` | ⚠️ outdated |
-| openSUSE Tumbleweed | `6.0.5` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for assimp lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `assimp` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +84,4 @@ Install metadata for assimp lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:45:34Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:21:18Z._
