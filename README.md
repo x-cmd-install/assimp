@@ -14,15 +14,25 @@ x install assimp
 
 ## Code insight
 
-Total: **655,847** lines of code across **1510** files in the top 5 languages.
+Total: **655,918** lines of code across **1511** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 216,183 | 53,489 | 39,441 | 745 |
+| Cpp | 216,254 | 53,504 | 39,451 | 746 |
 | Alex | 143,084 | 0 | 2,345 | 14 |
 | CHeader | 117,216 | 61,716 | 25,518 | 728 |
 | Cobol | 65,764 | 1 | 4 | 8 |
 | Xml | 41,658 | 13 | 60 | 15 |
+
+## OpenSSF Scorecard
+
+Overall score: **6.9 / 10**
+
+Lowest-scoring checks:
+
+- **Token-Permissions** (-1/10) — No tokens found
+- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -33,27 +43,27 @@ Total: **655,847** lines of code across **1510** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v6.0.6` (2026-11-09)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 13,392 · **Forks**: 3,319 · **Open issues**: 3,471 · **Contributors**: 724
+- **Stars**: 13,392 · **Forks**: 3,320 · **Open issues**: 3,472 · **Contributors**: 724
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 2936 · **Open PRs**: 153 · **Closed issues**: 2958 · **Open issues**: 513 · **Commits**: 13141
+- **Releases**: 40 · **Merged PRs**: 2944 · **Open PRs**: 145 · **Closed issues**: 2960 · **Open issues**: 512 · **Commits**: 13149
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 15 | 85 | 4 | 21 | 79 |
-| last60d | 2026-10-18 | 1 | 37 | 126 | 12 | 51 | 164 |
-| 90d | 2026-09-18 | 1 | 63 | 140 | 16 | 70 | 213 |
-| last180d | 2026-06-20 | 1 | 157 | 149 | 41 | 82 | 369 |
-| 360d | 2025-12-22 | 4 | 266 | 152 | 102 | 162 | 510 |
-| last720d | 2024-12-27 | 7 | 457 | 153 | 230 | 280 | 540 |
+| 30d | 2026-11-18 | 0 | 15 | 85 | 4 | 22 | 96 |
+| last60d | 2026-10-19 | 1 | 37 | 125 | 12 | 52 | 181 |
+| 90d | 2026-09-19 | 1 | 70 | 132 | 16 | 71 | 230 |
+| last180d | 2026-06-21 | 1 | 165 | 141 | 38 | 83 | 386 |
+| 360d | 2025-12-23 | 4 | 274 | 144 | 102 | 163 | 527 |
+| last720d | 2024-12-28 | 7 | 465 | 145 | 230 | 281 | 548 |
 
 ## Release assets
 
@@ -65,25 +75,6 @@ Total: **655,847** lines of code across **1510** files in the top 5 languages.
 | [windows-x64-v6.0.6.zip](https://github.com/assimp/assimp/releases/download/v6.0.6/windows-x64-v6.0.6.zip) | 17.8 MiB | `native/win/x64` |
 | [windows-x86-v6.0.6.zip](https://github.com/assimp/assimp/releases/download/v6.0.6/windows-x86-v6.0.6.zip) | 17.3 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **196** distros on [repology.org](https://repology.org/project/assimp). **42** are ✅ on the latest upstream release, **122** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `6.0.6` | ✅ latest |
-| Debian 14 | `6.0.6` | ✅ latest |
-| Debian 13 | `5.4.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `6.0.4` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.3.1` | ⚠️ outdated |
-| Arch | `6.0.6` | ✅ latest |
-| Homebrew | `6.0.6` | ✅ latest |
-| Fedora rawhide | `6.0.6` | ✅ latest |
-| Nix unstable | `6.0.5` | ⚠️ outdated |
-| Void | `6.0.6` | ✅ latest |
-| Alpine edge | `6.0.4` | ⚠️ outdated |
-| openSUSE Tumbleweed | `6.0.5` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for assimp lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `assimp` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +84,4 @@ Install metadata for assimp lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T06:53:59Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:09:38Z._
