@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,405 · **Forks**: 3,339 · **Open issues**: 3,485 · **Contributors**: 727
+- **Stars**: 13,409 · **Forks**: 3,341 · **Open issues**: 3,485 · **Contributors**: 727
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 2950 · **Open PRs**: 172 · **Closed issues**: 2963 · **Open issues**: 522 · **Commits**: 13155
+- **Releases**: 40 · **Merged PRs**: 2950 · **Open PRs**: 186 · **Closed issues**: 2963 · **Open issues**: 522 · **Commits**: 13155
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 14 | 83 | 5 | 25 | 104 |
-| last60d | 2026-10-27 | 1 | 30 | 136 | 11 | 61 | 164 |
-| 90d | 2026-09-27 | 1 | 73 | 156 | 19 | 80 | 232 |
-| last180d | 2026-06-29 | 1 | 163 | 168 | 40 | 93 | 390 |
-| 360d | 2025-12-31 | 4 | 279 | 171 | 105 | 172 | 542 |
-| last720d | 2025-01-05 | 7 | 469 | 172 | 232 | 291 | 547 |
+| 30d | 2026-11-27 | 0 | 14 | 96 | 5 | 25 | 77 |
+| last60d | 2026-10-28 | 1 | 29 | 150 | 8 | 53 | 140 |
+| 90d | 2026-09-28 | 1 | 72 | 170 | 18 | 79 | 217 |
+| last180d | 2026-06-30 | 1 | 163 | 182 | 40 | 93 | 377 |
+| 360d | 2026-01-01 | 4 | 279 | 185 | 105 | 172 | 539 |
+| last720d | 2025-01-06 | 7 | 466 | 186 | 231 | 291 | 547 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for assimp lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:45:12Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:33:58Z._
